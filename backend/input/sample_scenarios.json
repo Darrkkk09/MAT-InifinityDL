@@ -1,0 +1,30 @@
+[
+  {
+    "id": "SC-01",
+    "req_id": "REQ-01",
+    "title": "Check backend health",
+    "steps": [
+      "Send GET request to /",
+      "Verify status code is 200 and response contains message"
+    ]
+  },
+  {
+    "id": "SC-02",
+    "req_id": "REQ-02",
+    "title": "Verify frontend loads",
+    "steps": [
+      "Open the frontend URL",
+      "Verify the heading 'Multi-Agent Testing Framework' is visible"
+    ]
+  },
+  {
+    "id": "SC-03",
+    "req_id": "REQ-04",
+    "title": "Submit form without files",
+    "steps": [
+      "Open the frontend URL",
+      "Click the 'Run Tests' button without uploading files",
+      "Verify error message 'Please select all three input files.' is visible"
+    ]
+  }
+]

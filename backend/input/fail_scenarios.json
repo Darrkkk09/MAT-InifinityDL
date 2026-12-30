@@ -1,0 +1,20 @@
+[
+  {
+    "id": "SC-F01",
+    "req_id": "REQ-F01",
+    "title": "Call missing backend endpoint",
+    "steps": [
+      "Send GET request to /does-not-exist",
+      "Expect status code 200"
+    ]
+  },
+  {
+    "id": "SC-F02",
+    "req_id": "REQ-F02",
+    "title": "Check missing frontend text",
+    "steps": [
+      "Open the frontend URL",
+      "Verify the text 'This Heading Does Not Exist' is visible"
+    ]
+  }
+]

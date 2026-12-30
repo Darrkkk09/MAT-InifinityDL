@@ -1,0 +1,17 @@
+[
+  {
+    "agent": "api",
+    "test_id": "TC-F01",
+    "passed": false,
+    "attempts": 1,
+    "error": "Expected status 200, got 404"
+  },
+  {
+    "agent": "ui",
+    "test_id": "TC-F02",
+    "passed": false,
+    "recoveries": [],
+    "screenshot": "output\\f92481be-7ec9-4e9a-aed8-f3aa7e4077f2\\screenshots\\TC-F02.png",
+    "error": "Page.goto: Protocol error (Page.navigate): Cannot navigate to invalid URL\nCall log:\n  - navigating to \"http://localhost:5173http://localhost:3000\", waiting until \"load\"\n"
+  }
+]

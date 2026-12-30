@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+httpx
+jsonschema
+pydantic
+playwright
+langgraph
+langchain
+langchain-google-genai
